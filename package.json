@@ -1,0 +1,12 @@
+{
+  "name": "Breathe Smarter",
+  "version": "1.0.0",
+  "description": "AI-Powered Hyperlocal Air Quality Insights Platform",
+  "keywords": ["air-quality", "aqi", "machine-learning", "real-time", "health"],
+  "author": "Your Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/breathe-smarter"
+  }
+}
